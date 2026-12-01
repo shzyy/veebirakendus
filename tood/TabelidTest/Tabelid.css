@@ -1,0 +1,12 @@
+#Tb {
+    border-collapse: collapse;
+    width: 400px;
+    height: 300px;
+    table-layout: fixed;
+}
+#Tb td {
+    border: 2px solid #333;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 24px;
+}
