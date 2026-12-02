@@ -1,0 +1,15 @@
+.circle{
+    list-style-type: disc;
+}
+.sqare{
+    list-style-type: square;
+}
+.Cif{
+    list-style-type: numeric;
+}
+.buk{
+    list-style-type: upper-alpha;
+}
+.Rim{
+    list-style-type: upper-roman;
+}
